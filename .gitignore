@@ -1,0 +1,8 @@
+build/
+dist/
+installer/
+__pycache__/
+*.spec
+iz6kcq_config.json
+iz6kcq_error.log
+messaggi/
