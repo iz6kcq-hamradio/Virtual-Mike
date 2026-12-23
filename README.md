@@ -2,11 +2,14 @@
 
 Free real-time microphone processor for ham radio on Windows: noise gate, de-esser, compressor, limiter, switchable graphic / parametric EQ with presets, tube preamp, reverbs, roger beep and voice keyer. PTT/VOX and CAT control (OmniRig, Yaesu/Kenwood serial, Icom CI-V), FTDX101-style display, two rig profiles.
 
+![HAM RADIO VIRTUAL MIKE](docs/interfaccia.png)
+
 ![Platform](https://img.shields.io/badge/platform-Windows-blue) ![License](https://img.shields.io/badge/license-freeware-green)
 
 ## Features
 
-- **Audio chain:** noise gate, de-esser, voice changer, tube preamp, 80-3200 / 80-4000 Hz voice filter, switchable equalizer (9-band graphic +/-12 dB in 0.5 dB steps, or 3-band parametric in FTDX101 style; 14 presets + 2 user slots each) with a live response-curve display, compressor, slapback / room / plate reverb, limiter
+- **Four rack modules:** VM-1 meters and display, VM-2 audio / DSP with active-effects panel and TX spectrum, VM-3 equalizer and effects, VM-4 PTT, voice keyer and REPLAY RX
+- **Audio chain:** noise gate, de-esser, voice changer, tube preamp, Big Bottom, Aural Exciter, phase rotator, multiband compressor, speech clipper, noise reduction, 80-3200 / 80-4000 Hz voice filter, switchable equalizer (9-band graphic +/-12 dB in 0.5 dB steps, or 3-band parametric in FTDX101 style; 14 presets + 2 user slots each) with a live response-curve display, compressor, slapback / room / plate reverb, limiter
 - **Automatic setup:** automatic MIC IN and GATE adjustment (no transmission), automatic TX level calibration against the radio's ALC (target 30), selectable audio buffer 128-1024 with low-latency tips
 - **Meters:** VU meter, ALC, bar S-meter (TS-990 style), LED bars, voice scope and TX spectrum
 - **Radio control:** CAT through OmniRig, direct serial (Yaesu / Kenwood) or Icom CI-V; FTDX101-style display with VFO A/B, mode, local time and UTC
