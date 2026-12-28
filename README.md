@@ -35,7 +35,7 @@ Settings are stored in `%APPDATA%\VirtualMike_IZ6KCQ` (put an empty `portable.tx
 
 ## Manual
 
-[Manuale_VirtualMike_IZ6KCQ.pdf](Manuale_VirtualMike_IZ6KCQ.pdf) - user manual in Italian, English, German, French, Spanish and Portuguese (also available inside the program from the Manual menu).
+[Manuale_VirtualMike_IZ6KCQ_v1.4.0.pdf](Manuale_VirtualMike_IZ6KCQ_v1.4.0.pdf) - user manual in Italian, English, German, French, Spanish and Portuguese (also available inside the program from the Manual menu).
 
 ## Support and feedback
 
